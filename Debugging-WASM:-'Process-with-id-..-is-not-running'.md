@@ -1,0 +1,1 @@
+Updating Microsoft.AspNetCore.Components.WebAssembly.DevServer 6.0.8 to 6.0.9 resulted in the error mentioned. Updating to [.NET 6.0.109 SDK](https://github.com/dotnet/core/blob/main/release-notes/6.0/6.0.9/6.0.109.md) solved this. So in general: after updating the DevServer package you need to be sure you have the corresponding .NET SDK version (or higher) installed.
