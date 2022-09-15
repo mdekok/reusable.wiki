@@ -1,1 +1,1 @@
-[Let's Learn .NET - Blazor Hybrid](https://www.youtube.com/watch?v=iI058EA_maE) follows [Build a mobile and desktop app with Blazor Hybrid and .NET MAUI](https://docs.microsoft.com/en-us/training/modules/build-blazor-hybrid/)
+* 20220915 [Let's Learn .NET - Blazor Hybrid](https://www.youtube.com/watch?v=iI058EA_maE) follows [Build a mobile and desktop app with Blazor Hybrid and .NET MAUI](https://docs.microsoft.com/en-us/training/modules/build-blazor-hybrid/).
