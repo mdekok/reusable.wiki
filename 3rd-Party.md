@@ -1,0 +1,1 @@
+Notes about 3rd party solutions.
